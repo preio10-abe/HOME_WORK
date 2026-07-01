@@ -1,0 +1,17 @@
+{
+  "name": "language-learning-automation-backend",
+  "version": "1.0.0",
+  "description": "本地外语学习自动化系统后端：捕捉Claude.ai外语问题、每晚定时生成讲解prompt、检测重复提问",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "scheduler": "node scheduler.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.7"
+  }
+}
